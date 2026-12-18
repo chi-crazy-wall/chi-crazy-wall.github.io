@@ -150,3 +150,13 @@ footer span span{margin:0 10px}
 .practical{display:grid;place-items:center;min-height:360px;text-align:center}
 .practical h2{font-size:clamp(44px,5vw,66px);line-height:1.05;letter-spacing:-2px;margin:0}
 @media(max-width:540px){.practical{min-height:260px}}
+
+.pdf-status{font-size:13px;font-weight:600;max-width:none;text-underline-offset:4px}
+.pdf-status:hover,.reset-notes:hover{color:var(--red)}
+.reset-notes{background:none;border:0;text-decoration:underline;text-underline-offset:4px;color:var(--ink);font-weight:600;font-size:13px;font-family:inherit;padding:12px;cursor:pointer}
+@media screen and (min-width:901px) and (any-pointer:fine){
+  .comparison{z-index:auto}
+  .term{cursor:grab;user-select:none;-webkit-user-select:none;translate:var(--x,0px) var(--y,0px);z-index:var(--layer,1)}
+  .term.dragging{cursor:grabbing;box-shadow:3px 12px 22px #24282238}
+  .comparison:has(.moved) .same{visibility:hidden}
+}
